@@ -2,6 +2,8 @@
 
 CareNow is a web app that helps ICU nurses and supervisors keep track of workload, help requests, tasks and shift handovers during a busy, understaffed shift.
 
+**Live demo:** https://singhadrika24-boop.github.io/CareNow/
+
 > **Prototype.** All patients, staff and results are synthetic. CareNow supports coordination only; it does not diagnose, treat or make clinical decisions.
 
 ![Landing page](docs/screenshots/landing.png)
