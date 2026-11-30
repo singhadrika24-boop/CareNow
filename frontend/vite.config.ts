@@ -1,0 +1,11 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+
+// The 3D ward and the simulator chart are lazy-loaded (React.lazy), so Vite
+// splits three.js and Recharts out of the landing-page bundle automatically.
+export default defineConfig({
+  plugins: [react()],
+  server: { port: 5180, strictPort: true },
+  preview: { port: 4180, strictPort: true },
+  build: { chunkSizeWarningLimit: 1400 },
+});

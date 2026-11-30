@@ -1,0 +1,68 @@
+/* CareNow design tokens. Contrast ratios are verified in docs/design-system.md. */
+:root {
+  /* Neutrals */
+  --bg: #f4f7fa;
+  --surface: #ffffff;
+  --surface-2: #f8fafc;
+  --border: #dbe3ec;
+  --border-strong: #c3cfdc;
+  --text: #1b2b3c;
+  --text-2: #4f6073;
+  --text-3: #5f6f80;
+
+  /* Interaction — blue */
+  --blue-700: #1a4f91;
+  --blue-600: #1f5fad;
+  --blue-100: #e6effa;
+  --blue-50: #f1f6fc;
+
+  /* Coordination / suggestions — teal */
+  --teal-700: #0b6b68;
+  --teal-600: #0f7f7c;
+  --teal-100: #dff2f0;
+
+  /* Status */
+  --green-700: #22663f;
+  --green-100: #e3f3e8;
+  --moderate-700: #2a5f9e;
+  --moderate-100: #e5eef9;
+  --amber-700: #8a5300;
+  --amber-500: #e0a127;
+  --amber-100: #fcf1d9;
+  --orange-700: #a3470f;
+  --orange-100: #fbe7da;
+  --red-700: #a8231b;
+  --red-100: #fbe4e2;
+  --grey-700: #56626f;
+  --grey-100: #edf0f3;
+
+  /* Type */
+  --font: 'Inter Variable', 'Segoe UI', system-ui, sans-serif;
+  --fs-xs: 0.8125rem; /* 13px — minimum for clinical text */
+  --fs-sm: 0.875rem; /* 14px */
+  --fs-md: 1rem; /* 16px body */
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.375rem;
+  --fs-2xl: 1.75rem;
+  --fs-3xl: 2.5rem;
+
+  /* Space (4px grid) */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 20px;
+  --s6: 24px;
+  --s8: 32px;
+  --s10: 40px;
+  --s12: 48px;
+  --s16: 64px;
+
+  --radius-sm: 4px;
+  --radius: 6px;
+  --radius-lg: 10px;
+  --shadow-1: 0 1px 2px rgba(16, 38, 64, 0.06), 0 1px 1px rgba(16, 38, 64, 0.04);
+  --shadow-2: 0 8px 24px rgba(16, 38, 64, 0.12);
+  --focus: 0 0 0 3px rgba(31, 95, 173, 0.35);
+  --sidebar-w: 232px;
+}
