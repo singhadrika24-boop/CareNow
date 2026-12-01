@@ -4,6 +4,10 @@ All notable changes to CareNow. Each pull request into `main` adds its own line 
 
 ## 2026-12-01
 
+### CI
+
+- validate PR titles and update changelog ([#1](https://github.com/singhadrika24-boop/CareNow/pull/1)) by @singhadrika24-boop
+
 ### Docs
 
 - Compress pitch deck to under 10 MB
